@@ -2,3 +2,6 @@
 */__pycache__/
 .env
 SPEC.md
+typescript/node_modules/
+dist/
+node_modules/
